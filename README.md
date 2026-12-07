@@ -20,6 +20,12 @@ Run Windows games on Apple Silicon Macs: Steam and any installer, a library with
 
 Install Steam or a compatible Windows game from its installer — it shows up in your library with cover art. Pick a graphics engine and hit Play. No Windows, no virtual machines, no paid CrossOver.
 
+> **What this app ships and what it downloads.** The app and this repository contain only DStudio code (MIT). Wine, the wrapper and the graphics layers are **not** included: on first launch the app downloads them from the public GitHub releases of [Sikarugir-App](https://github.com/Sikarugir-App) (SHA-256 checked).
+>
+> **D3DMetal** is Apple’s proprietary component from the [Game Porting Toolkit](https://developer.apple.com/games/game-porting-toolkit/). It comes inside the Sikarugir template, not from us, and stays off until you read and accept Apple’s license in the app (Apple silicon only). Apple licenses it as an evaluation environment for developing, testing and evaluating games and allows distribution only for non-commercial purposes — read the full text and decide for yourself. Without it the app uses the open-source DXMT or DXVK.
+>
+> Not affiliated with, endorsed or sponsored by Apple, Valve, CodeWeavers, Microsoft or the Wine project. Windows, Steam, CrossOver and D3DMetal are trademarks of their owners. Run only games you own or are licensed to use; games with kernel-level anti-cheat usually do not work under Wine.
+
 ## Features
 
 - **Cover art, automatically** — Pulled from Steam or the game’s icon. Your library looks like a library, not a folder of shortcuts.
@@ -67,6 +73,15 @@ Without a signing certificate the app is signed ad-hoc (`SIGN_ID=-`); set `SIGN_
 Layout: `games/` — the app (`app.conf`, `Sources/`, `i18n/`), `DStudioKit/` — the shared base of DStudio apps
 (theme, onboarding, settings, permissions, components, updates), `tools/strings.py` — builds the localizations and stops
 the build if a string is missing in any language.
+
+## Third-party components (downloaded on first launch, not part of this repository)
+
+- [Wine](https://www.winehq.org) — LGPL-2.1-or-later; engine build `WS12WineSikarugir11.0_1` from [Sikarugir-App/Engines](https://github.com/Sikarugir-App/Engines) (sources: [gitlab.winehq.org/wine/wine](https://gitlab.winehq.org/wine/wine), [Sikarugir-App/wine](https://github.com/Sikarugir-App/wine))
+- Wrapper `Template-1.0.29` — [Sikarugir-App/Template](https://github.com/Sikarugir-App/Template): Configure.app LGPL-2.1 ([sources](https://github.com/Sikarugir-App/Sikarugir-foss-sources)), Sikarugir Launcher — under Sikarugir’s own terms
+- [DXMT](https://github.com/3Shain/dxmt) — LGPL-2.1 · [DXVK](https://github.com/doitsujin/dxvk) — zlib · [MoltenVK](https://github.com/KhronosGroup/MoltenVK) — Apache-2.0 · GStreamer — LGPL (inside the template)
+- D3DMetal — © Apple Inc., [Apple Game Porting Toolkit license](https://github.com/Sikarugir-App/Sikarugir/blob/main/D3DMetal/4.0/License.pdf); used only after you accept it
+- Steam installer — downloaded from Valve’s servers only when you choose “Install Steam”
+- Cover art — Steam store images, © their owners; shown only in your local library
 
 ## License
 
