@@ -3,13 +3,19 @@
 Run Windows games on Apple Silicon Macs: Steam and any installer, a library with cover art, three graphics engines (D3DMetal, DXMT, DXVK), separate bottles. Free.
 
 [![Latest release](https://img.shields.io/github/v/release/dstudiolabs/ds-winportsoft?label=download&color=C6F43F&labelColor=0E0F12)](https://github.com/dstudiolabs/ds-winportsoft/releases)
-[![macOS 14.0+](https://img.shields.io/badge/macOS-14.0%2B-0E0F12)](https://dstudio.com.ua/soft/ds-winportsoft/)
+[![macOS 14.0+](https://img.shields.io/badge/macOS-14.0%2B-0E0F12)](#macos)
 [![License: MIT](https://img.shields.io/badge/license-MIT-0E0F12)](LICENSE)
 
+**Download for macOS:** [DS-WinPortSoft.dmg](https://github.com/dstudiolabs/ds-winportsoft/releases/latest/download/DS-WinPortSoft.dmg) · [all files](https://github.com/dstudiolabs/ds-winportsoft/releases)
+
 <p align="center">
-  <img src="docs/en-05-inspector.png" width="300" alt="DS WinPortSoft — inspector">
-  <img src="docs/en-03-library.png" width="300" alt="DS WinPortSoft — library">
-  <img src="docs/en-07-setup.png" width="300" alt="DS WinPortSoft — setup">
+  <img src="docs/en-03-library.png" width="48.0%" alt="DS WinPortSoft — game library" title="DS WinPortSoft — game library">
+  <img src="docs/en-05-inspector.png" width="48.0%" alt="DS WinPortSoft — game settings" title="DS WinPortSoft — game settings">
+</p>
+<p align="center">
+  <img src="docs/en-07-setup.png" width="32.8%" alt="DS WinPortSoft — setup" title="DS WinPortSoft — setup">
+  <img src="docs/en-09-new-bottle.png" width="32.8%" alt="DS WinPortSoft — new bottle" title="DS WinPortSoft — new bottle">
+  <img src="docs/en-15-settings-general.png" width="30.5%" alt="DS WinPortSoft — settings: general" title="DS WinPortSoft — settings: general">
 </p>
 
 Install Steam or a compatible Windows game from its installer — it shows up in your library with cover art. Pick a graphics engine and hit Play. No Windows, no virtual machines, no paid CrossOver.
@@ -24,9 +30,11 @@ Install Steam or a compatible Windows game from its installer — it shows up in
 - **For power users** — Custom launch options, the launch file, the game folder and the Wine log — under Advanced.
 
 17 interface languages (follows the system, switchable in Settings), light and dark theme, built-in update check.
-Everything runs on your Mac — no accounts, no servers of ours.
+Everything runs on your computer — no accounts, no servers of ours.
 
 ## Install
+
+### macOS
 
 **Download:** [DS-WinPortSoft.dmg](https://github.com/dstudiolabs/ds-winportsoft/releases/latest/download/DS-WinPortSoft.dmg) (or [DS-WinPortSoft.zip](https://github.com/dstudiolabs/ds-winportsoft/releases/latest/download/DS-WinPortSoft.zip)) from the [latest release](https://github.com/dstudiolabs/ds-winportsoft/releases) or from
 [dstudio.com.ua/soft/ds-winportsoft](https://dstudio.com.ua/soft/ds-winportsoft/). Open the .dmg and drag **DS WinPortSoft** to Applications.
@@ -44,7 +52,8 @@ Requires macOS 14.0 or later, Apple Silicon or Intel.
 
 ## Build from source
 
-Needs Xcode Command Line Tools (`xcode-select --install`) and Python 3 — no Xcode project, no SwiftPM.
+This repository holds the macOS app. Needs Xcode Command Line Tools (`xcode-select --install`) and Python 3 —
+no Xcode project, no SwiftPM.
 
 ```sh
 git clone https://github.com/dstudiolabs/ds-winportsoft.git
@@ -67,8 +76,8 @@ the build if a string is missing in any language.
 
 **DS WinPortSoft** — Запуск Windows-ігор на Mac з Apple Silicon: Steam і будь-які установники, бібліотека з обкладинками, три рушії графіки (D3DMetal, DXMT, DXVK), окремі пляшки. Безкоштовно.
 
-- Завантажити: [DS-WinPortSoft.dmg](https://github.com/dstudiolabs/ds-winportsoft/releases/latest/download/DS-WinPortSoft.dmg) (або [.zip](https://github.com/dstudiolabs/ds-winportsoft/releases/latest/download/DS-WinPortSoft.zip)), macOS 14.0+, Apple Silicon і Intel.
+- macOS 14.0+ (Apple Silicon і Intel): [DS-WinPortSoft.dmg](https://github.com/dstudiolabs/ds-winportsoft/releases/latest/download/DS-WinPortSoft.dmg) (або [.zip](https://github.com/dstudiolabs/ds-winportsoft/releases/latest/download/DS-WinPortSoft.zip)).
 - Через Homebrew: `brew tap dstudiolabs/tap && brew trust dstudiolabs/tap && brew install --cask ds-winportsoft`
 - Сторінка програми: <https://dstudio.com.ua/soft/ds-winportsoft/>
 
-Безкоштовно, відкритий код (MIT). Працює на вашому Mac, без наших серверів.
+Безкоштовно, відкритий код (MIT). Працює на вашому комп’ютері, без наших серверів.
