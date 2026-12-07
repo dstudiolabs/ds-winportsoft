@@ -1,9 +1,9 @@
 # DS WinPortSoft
 
-Run Windows games on Apple Silicon Macs: Steam and any installer, a library with cover art, three graphics engines (D3DMetal, DXMT, DXVK), separate bottles. Free.
+Run Windows games on your Mac (Apple Silicon or Intel): Steam and any installer, a library with cover art, three graphics engines (D3DMetal, DXMT, DXVK), separate bottles. Free.
 
 [![Latest release](https://img.shields.io/github/v/release/dstudiolabs/ds-winportsoft?label=download&color=C6F43F&labelColor=0E0F12)](https://github.com/dstudiolabs/ds-winportsoft/releases)
-[![macOS 14.0+](https://img.shields.io/badge/macOS-14.0%2B-0E0F12)](#macos)
+[![macOS 14.6+](https://img.shields.io/badge/macOS-14.6%2B-0E0F12)](#macos)
 [![License: MIT](https://img.shields.io/badge/license-MIT-0E0F12)](LICENSE)
 
 **Download for macOS:** [DS-WinPortSoft.dmg](https://github.com/dstudiolabs/ds-winportsoft/releases/latest/download/DS-WinPortSoft.dmg) · [all files](https://github.com/dstudiolabs/ds-winportsoft/releases)
@@ -25,6 +25,8 @@ Install Steam or a compatible Windows game from its installer — it shows up in
 > **D3DMetal** is Apple’s proprietary component from the [Game Porting Toolkit](https://developer.apple.com/games/game-porting-toolkit/). It comes inside the Sikarugir template, not from us, and stays off until you read and accept Apple’s license in the app (Apple silicon only). Apple licenses it as an evaluation environment for developing, testing and evaluating games and allows distribution only for non-commercial purposes — read the full text and decide for yourself. Without it the app uses the open-source DXMT or DXVK.
 >
 > Not affiliated with, endorsed or sponsored by Apple, Valve, CodeWeavers, Microsoft or the Wine project. Windows, Steam, CrossOver and D3DMetal are trademarks of their owners. Run only games you own or are licensed to use; games with kernel-level anti-cheat usually do not work under Wine.
+>
+> **Requirements:** macOS 14.6 or later (the Sikarugir wrapper needs 14.6), Apple Silicon or Intel. On Apple Silicon the Wine engine runs through Rosetta 2 — the app installs it with one button. D3DMetal works only on Apple Silicon; on Intel use DXMT or DXVK. So far we have tested on Apple Silicon only.
 
 ## Features
 
@@ -54,7 +56,7 @@ brew trust dstudiolabs/tap   # Homebrew 5 asks to trust third-party taps once
 brew install --cask ds-winportsoft
 ```
 
-Requires macOS 14.0 or later, Apple Silicon or Intel.
+Requires macOS 14.6 or later, Apple Silicon or Intel.
 
 ## Build from source
 
@@ -89,9 +91,9 @@ the build if a string is missing in any language.
 
 ## Українською
 
-**DS WinPortSoft** — Запуск Windows-ігор на Mac з Apple Silicon: Steam і будь-які установники, бібліотека з обкладинками, три рушії графіки (D3DMetal, DXMT, DXVK), окремі пляшки. Безкоштовно.
+**DS WinPortSoft** — Запуск Windows-ігор на Mac (Apple Silicon або Intel): Steam і будь-які установники, бібліотека з обкладинками, три рушії графіки (D3DMetal, DXMT, DXVK), окремі пляшки. Безкоштовно.
 
-- macOS 14.0+ (Apple Silicon і Intel): [DS-WinPortSoft.dmg](https://github.com/dstudiolabs/ds-winportsoft/releases/latest/download/DS-WinPortSoft.dmg) (або [.zip](https://github.com/dstudiolabs/ds-winportsoft/releases/latest/download/DS-WinPortSoft.zip)).
+- macOS 14.6+ (Apple Silicon і Intel): [DS-WinPortSoft.dmg](https://github.com/dstudiolabs/ds-winportsoft/releases/latest/download/DS-WinPortSoft.dmg) (або [.zip](https://github.com/dstudiolabs/ds-winportsoft/releases/latest/download/DS-WinPortSoft.zip)).
 - Через Homebrew: `brew tap dstudiolabs/tap && brew trust dstudiolabs/tap && brew install --cask ds-winportsoft`
 - Сторінка програми: <https://dstudio.com.ua/soft/ds-winportsoft/>
 
